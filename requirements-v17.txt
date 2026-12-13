@@ -1,0 +1,6 @@
+-r requirements.txt
+transformers==4.53.3
+tokenizers==0.21.4
+huggingface-hub==0.36.2
+safetensors==0.8.0
+requests>=2.31

@@ -13,3 +13,10 @@ __pycache__/
 .env*
 models/
 experiments/
+
+!selection9.json
+!selection10.json
+e5/
+ru19/
+xlm19/
+v16-inputs/
