@@ -1,0 +1,15 @@
+*.csv
+*.zip
+*.json*
+.venv/
+__pycache__/
+*.pyc
+*.npz
+*.npy
+*.pt
+*.safetensors
+*.bin
+*.pkl
+.env*
+models/
+experiments/
