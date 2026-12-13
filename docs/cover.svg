@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title">
+<title id="title">Цена торга. Macro F1 на Stepik — 90,18%</title>
+<defs>
+<linearGradient id="bg" x2="1" y2="0.45"><stop stop-color="#101b33"/><stop offset="1" stop-color="#133d45"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.2" fill="#80edd4" opacity=".19"/></pattern>
+</defs>
+<rect width="1200" height="300" fill="url(#bg)" rx="22"/>
+<path fill="url(#dots)" d="M630 0h540v290H630z"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="54" y="61" fill="#67e4c4" font-size="18" font-weight="bold" letter-spacing="3">AVITO  /  NLP     •     V19</text>
+<text x="50" y="152" fill="#f3f8ff" font-size="74" font-weight="bold">Цена торга</text>
+<text x="54" y="237" fill="#78f4cd" font-size="42" font-weight="bold">90,18%</text>
+<text x="254" y="233" fill="#d0dfec" font-size="23">Macro F1 на Stepik</text>
+<path d="M708 55h273q19 0 19 19v31q0 19-19 19H724l-25 16v-16q-10-3-10-19V74q0-19 19-19" fill="#314c62"/>
+<text x="714" y="99" fill="white" font-size="25">Продаю за 15 000 ₽</text>
+<path d="M765 161h359q19 0 19 19v35q0 13-9 17v16l-24-14H765q-19 0-19-19v-35q0-19 19-19" fill="#9cf8df"/>
+<text x="770" y="207" font-size="25" fill="#0a3338">За <tspan font-weight="bold" text-decoration="underline">13 тысяч</tspan> заберу.</text>
+</g></svg>
